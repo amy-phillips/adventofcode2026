@@ -3,6 +3,11 @@
 with open("day2input.txt","r") as f:
     input = f.read()
 
+# i want the string sorted, with all the reds first, then violets, the blues
+ordering="rvbgyo"
+sorted_string = sorted(input, key=ordering.find)
+
+print(sorted_string)
 
 def get_dist(current_char : str, new_char: str) -> int:
     ordering="roygbv"
@@ -16,7 +21,7 @@ def get_dist(current_char : str, new_char: str) -> int:
 
 total_dist = 0
 current_colour='r'
-for c in input:
+for c in sorted_string:
     dist = get_dist(current_colour, c)
     current_colour = c
     total_dist += dist

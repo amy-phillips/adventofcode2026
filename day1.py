@@ -1,4 +1,3 @@
-import numpy
 
 with open("day1input.txt","r") as f:
     input = f.read()
