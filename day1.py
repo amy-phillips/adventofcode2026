@@ -12,7 +12,7 @@ for line in input.split('\n'):
     else:
         ids[id]=1
 
-sorted_ids = sorted(ids.items(), key=lambda item: item[1], reverse=True)
+sorted_ids = sorted(ids.items(), key=lambda item: item[1])
 
 print(sorted_ids)
 
@@ -21,3 +21,4 @@ for i in range(3):
     result *= sorted_ids[i][0]
 
 print(result)
+
